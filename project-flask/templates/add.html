@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Add Expense - Expense Tracker{% endblock %}
+
+{% block content %}
+<h3 class="mb-3">Add New Expense</h3>
+
+<form method="POST" class="card card-body shadow-sm">
+  <div class="mb-3">
+    <label class="form-label">Title</label>
+    <input type="text" name="title" class="form-control" placeholder="e.g. Swiggy Dinner" required />
+  </div>
+
+  <div class="row g-3 mb-3">
+    <div class="col-md-4">
+      <label class="form-label">Amount (₹)</label>
+      <input type="number" step="0.01" name="amount" class="form-control" placeholder="0.00" required />
+    </div>
+    <div class="col-md-4">
+      <label class="form-label">Category</label>
+      <select name="category" class="form-select">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Rent</option>
+        <option>Bills</option>
+        <option>Shopping</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="col-md-4">
+      <label class="form-label">Date</label>
+      <input type="date" name="date" class="form-control" />
+    </div>
+  </div>
+
+  <div class="d-flex gap-2">
+    <button type="submit" class="btn btn-primary">Save Expense</button>
+    <a href="{{ url_for('index') }}" class="btn btn-outline-secondary">Cancel</a>
+  </div>
+</form>
+{% endblock %}

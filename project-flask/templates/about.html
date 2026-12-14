@@ -1,10 +1,17 @@
 {% extends "base.html" %}
-
-{% block title %}About{% endblock %}
+{% block title %}About - Expense Tracker{% endblock %}
 
 {% block content %}
-  <h1>About</h1>
-  <!-- TODO: write about your project and yourself -->
-  <p>This website was made by <strong>Your Name</strong> at Buildathon 2.</p>
-  <p><a href="{{ url_for('home') }}">← Back home</a></p>
+<div class="card card-body shadow-sm">
+  <h3 class="mb-3">About Expense Tracker</h3>
+  <p>
+    A lightweight personal finance tracker built with <strong>Flask</strong>,
+    <strong>SQLite</strong>, and <strong>Bootstrap 5</strong>.
+  </p>
+  <ul class="mb-0">
+    <li>Track daily expenses across categories.</li>
+    <li>Monitor spending against a monthly budget limit.</li>
+    <li>Export your transaction history to CSV anytime.</li>
+  </ul>
+</div>
 {% endblock %}
